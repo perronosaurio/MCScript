@@ -354,6 +354,12 @@ docs/                 configuration and plugin API guides
 See [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request, and [SECURITY.md](SECURITY.md) to
 report a security problem privately.
 
+## AI disclosure
+
+MCScript started as a small personal project years ago. In 2026 I rewrote and expanded it from scratch with the
+help of AI. The design decisions, testing and direction are mine, but most of the code was AI-generated. Feedback
+and bug reports are welcome.
+
 ## License
 
 [MIT](LICENSE). MCScript isn't affiliated with Mojang, Microsoft or the ClassiCube project.
